@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!--Forms-->
+    <form action="">
+        <!--username-->
+        <div>
+            <lable for="un">Username</lable>
+            <input type="text" name="username" id="un" required minlength="4">
+        </div>
+        <br>
+        <!--Password-->
+        <div>
+            <lable for="p">Password</lable>
+            <input type="password" name="password" id="p">
+        </div>
+        <br>
+        <!--email-->
+        <div>
+            <lable for="em">email</lable>
+            <input type="email" name="email" id="em">
+        </div>
+        <br>
+        <!--date of birth-->
+        <div>
+            <lable for="dob">Date of Birth</lable>
+            <input type="date" name="dob" id="dob">
+        </div>
+        <br>
+        <!--gender(radio)-->
+        <div>
+            <lable for="gender">Select Gender</lable>
+        <div>
+            <input type="radio" name="gender" id="male">
+            <lable for="male">Male</lable>
+
+            <input type="radio" name="gender" id="female">
+            <lable for="female">Female</lable>
+        </div>
+        </div>
+        <br>
+        <!--select state-->
+        <div>
+            <lable for="Select state">Select state</lable>
+            <select name = "state" id="state">
+                <option value="Telangana">Telangana</option>
+                <option value="Andhra">Andhra Pradesh</option>
+                <option value="Karnataka">Karnataka</option>
+            </select>
+        </div>
+
+        
+        <br>
+
+        <!--skills(checkbox)-->
+        <div>
+            <!--skill 1-->
+            <div>
+                <input type="checkbox" name="html" id="html">
+                <lable for="html">HTML</lable>
+            </div>
+            <div>
+                <input type="checkbox" name="react" id="html">
+                <lable for="react">React</lable>
+            </div>
+            <div>
+                <input type="checkbox" name="css" id="html">
+                <lable for="css">CSS</lable>
+            </div>
+            <div>
+                <input type="checkbox" name="js" id="html">
+                <lable for="js">JS</lable>
+            </div>
+            <div>
+                <input type="checkbox" name="node" id="html">
+                <lable for="node">Nodejs</lable>
+            </div>
+        </div>
+        <br>
+        <!--Submit button-->
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>
